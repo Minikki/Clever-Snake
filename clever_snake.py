@@ -228,7 +228,8 @@ BORDER = (48, 62, 82)
 
 
 def load_language_data() -> Dict[str, Any]:
-    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "language_data.json")
+    bundle_dir = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
+    path = os.path.join(bundle_dir, "language_data.json")
     with open(path, encoding="utf-8") as data_file:
         data = json.load(data_file)
 

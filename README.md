@@ -42,6 +42,10 @@
 На Windows можно запустить `launch_game_windows.bat`, а на Linux/macOS —
 `launch_game_unix.sh`.
 
+Чтобы собрать один Windows-файл `.exe`, выполните в PowerShell:
+`python -m pip install pyinstaller`, затем запустите `build_windows.bat`.
+Готовый файл появится в `dist/CleverSnake.exe`; языковые данные уже включены в него.
+
 ## Управление
 
 ### Основные клавиши:
@@ -133,6 +137,7 @@ Clever-Snake/
 ├── requirements.txt       # Зависимости Python
 ├── launch_game_windows.bat # Запуск на Windows
 ├── launch_game_unix.sh    # Запуск на Linux/macOS
+├── build_windows.bat      # Сборка одного Windows .exe
 ├── check_korean_fonts.py  # Проверка корейских шрифтов
 └── korean_fonts_setup.md  # Инструкция по установке шрифтов
 ```
